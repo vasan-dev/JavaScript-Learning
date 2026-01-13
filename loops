@@ -1,0 +1,64 @@
+-----WHILE LOOP-----
+
+let userName = "Ajay";
+let correctPasswd = "aj123";
+let userInput = "";
+
+while(userInput !== correctPasswd){
+    userInput = prompt(`Enter password for ${userName} :`);
+    
+    if(userInput !== correctPasswd){
+        console.log(`Enter correct password for ${userName} :`);
+    }
+}
+
+console.log("Access Granted");
+
+-----DO LOOP-----
+
+let batterylvl= 20;
+
+do{
+    console.log(`Your battery is ${batterylvl}`);
+    batterylvl += 1;
+    
+    }while(batterylvl <100);
+
+console.log("Fully Charged");
+
+-----FOOR LOOP-----
+
+for(let i=1; i<5; i++){
+    console.log("hello");
+}
+
+
+for (let i =1; i<5; i++){
+    console.log("vijay");
+    for(let i =1; i<5; i++){
+        console.log("Ajith");
+    }
+}
+
+
+const n =5;
+
+for (let i = 1; i<=n; i++){
+    let row = 's';
+    
+    for(let j =1; j<=i; j++ ){
+        row += '*';
+    }
+    console.log(row);
+}
+
+understanding 
+
+let out ='';
+
+for(let i=0; i<4; i++){
+    for(let j=0; j<4; j++)
+    out = out + '* ';
+}
+
+console.log(out)
